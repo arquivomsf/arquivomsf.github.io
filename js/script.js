@@ -99,7 +99,7 @@ function get_franquia_capas(id,nome,capas) {
 
     let resultado = `
         <div class="item_card franquia_item franquia_${id} bg-white flex flex-col *:not-first:border-t *:border-gray-300 shadow-md rounded-md border border-gray-200">
-            <a href="franquia?id=${id}" class="item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
+            <a href="franquia?id=${id}" class="item_link item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
                 <div class="relative h-auto">
                     <div class="w-auto h-[180px]">
                         ${capas_html}

@@ -1,238 +1,248 @@
-/*netruim theme*/
 body[data-tema="netruim"] {
   font-family: 'Times New Roman' !important;
   line-height: 1.5rem !important;
   transition: none !important;
   background-color: white;
-}
 
-body[data-tema="netruim"] img {
-  image-rendering: pixelated;
-}
+  & img {
+    image-rendering: pixelated;
+  }
 
-body[data-tema="netruim"] .tabcontent > div > div, body[data-tema="netruim"] .tabcontent > div > div > a {
-  background-color: inherit !important;
-  box-shadow: none !important;
-  border: none !important;
-}
+  .item_card,
+  .item_link {
+    background-color: inherit !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
 
-body[data-tema="netruim"] .tabcontent > div > div > a {
-  color: revert !important;
-  text-decoration: revert !important;
-}
+  .item_link {
+    color: revert !important;
+    text-decoration: revert !important;
+  }
 
-body[data-tema="netruim"] .nav-link:not(select) {
-  color: revert !important;
-  text-decoration: revert !important;
-  background-color: inherit !important;
-}
+  .nav-link:not(select) {
+    color: revert !important;
+    text-decoration: revert !important;
+    background-color: inherit !important;
+  }
 
-body[data-tema="netruim"] nav {
-  background-color: white !important;
-  color: black !important;
-}
+  & nav {
+    background-color: white !important;
+    color: black !important;
+  }
 
-body[data-tema="netruim"] nav > div > div > div {
-  background-color: revert !important;
-  color: revert !important;
-  border: revert;
-  border-radius: revert;
-  box-shadow: revert;
-  text-decoration: revert;
-  transition: none !important;
-}
+  & nav > div > div > div {
+    background-color: revert !important;
+    color: revert !important;
+    border: revert;
+    border-radius: revert;
+    box-shadow: revert;
+    text-decoration: revert;
+    transition: none !important;
+  }
 
-body[data-tema="netruim"] nav > div > div > div > a, body[data-tema="netruim"] nav > div > button, body[data-tema="netruim"] #sidebar_main > div > button, body[data-tema="netruim"] .btn-plataforma {
-  background-color: revert !important;
-  color: revert !important;
-  border: revert;
-  border-radius: revert;
-  box-shadow: revert;
-  text-decoration: revert;
-  padding: revert;
-  transition: none !important;
-}
+  & nav > div > div > div > a,
+  & nav > div > button,
+  #sidebar_main > div > button,
+  .btn-plataforma {
+    background-color: revert !important;
+    color: revert !important;
+    border: revert;
+    border-radius: revert;
+    box-shadow: revert;
+    text-decoration: revert;
+    padding: revert;
+    transition: none !important;
+  }
 
-body[data-tema="netruim"] select {
-  background-color: revert !important;
-  color: black !important;
-  border: revert !important;
-  box-shadow: revert !important;
-}
+  & select {
+    background-color: revert !important;
+    color: black !important;
+    border: revert !important;
+    box-shadow: revert !important;
+  }
 
-body[data-tema="netruim"] input {
-  background-color: revert !important;
-  color: black !important;
-  border: revert !important;
-  box-shadow: revert !important;
-  outline: revert !important;
-}
+  & input {
+    background-color: revert !important;
+    color: black !important;
+    border: revert !important;
+    box-shadow: revert !important;
+    outline: revert !important;
+  }
 
-body[data-tema="netruim"] .list-group, body[data-tema="netruim"] .list-group-item {
-  border: none !important;
-}
+  .list-group,
+  .list-group-item {
+    border: none !important;
+  }
 
-body[data-tema="netruim"] .list-group-item::before {
-  content: "•";
-  margin-right: 5px;
-}
+  .list-group-item::before {
+    content: "•";
+    margin-right: 5px;
+  }
 
-body[data-tema="netruim"] .btn-dark {
-  background-color: revert !important;
-  color: revert !important;
-  text-decoration: revert !important;
-}
+  .btn-dark {
+    background-color: revert !important;
+    color: revert !important;
+    text-decoration: revert !important;
+  }
 
-body[data-tema="netruim"] i.italic {
-  font-style: normal;
-  &::before {
+  & i.italic {
+    font-style: normal;
+    &::before {
     content: "[";
-  }
-  &::after {
+    }
+    &::after {
     content: "]";
+    }
   }
-}
 
-body[data-tema="netruim"] i.fa-search {
-  width: max-content;
-  font-family: 'Times New Roman' !important;
-}
+  & i.fa-search {
+    width: max-content;
+    font-family: 'Times New Roman' !important;
+  }
 
-body[data-tema="netruim"] i.fa-search::before {
-  content: "[search]";
-}
+  & i.fa-search::before {
+    content: "[search]";
+  }
 
-body[data-tema="netruim"] i.fa-bars {
-  width: max-content;
-  font-family: 'Times New Roman' !important;
-}
+  & i.fa-bars {
+    width: max-content;
+    font-family: 'Times New Roman' !important;
+  }
 
-body[data-tema="netruim"] i.fa-bars::before {
-  content: "[bars]";
-}
+  & i.fa-bars::before {
+    content: "[bars]";
+  }
 
-body[data-tema="netruim"] i.fa-home, body[data-tema="netruim"] > .pagecontent > p > a > i.fa-home {
-  width: max-content;
-  font-family: 'Times New Roman' !important;
-}
+  & i.fa-home,
+  > .pagecontent > p > a > i.fa-home {
+    width: max-content;
+    font-family: 'Times New Roman' !important;
+  }
 
-body[data-tema="netruim"] i.fa-home::before, body[data-tema="netruim"] > .pagecontent > p > a > i.fa-home::before {
-  content: "[home]";
-}
+  & i.fa-home::before,
+  > .pagecontent > p > a > i.fa-home::before {
+    content: "[home]";
+  }
 
-body[data-tema="netruim"] i.fa-google-drive:not(.btn-plataforma > *)::before {
-  content: "[gd]";
-}
+  & i.fa-google-drive:not(.btn-plataforma > *)::before {
+    content: "[gd]";
+  }
 
-body[data-tema="netruim"] i.fa-google-drive:not(.btn-plataforma > *) {
-  padding-right: 0.5rem;
-  width: max-content;
-  font-family: 'Times New Roman' !important;
-}
+  & i.fa-google-drive:not(.btn-plataforma > *) {
+    padding-right: 0.5rem;
+    width: max-content;
+    font-family: 'Times New Roman' !important;
+  }
 
-body[data-tema="netruim"] i.fa-internet-archive:not(.btn-plataforma > *)::before {
-  content: "[ia]";
-}
+  & i.fa-internet-archive:not(.btn-plataforma > *)::before {
+    content: "[ia]";
+  }
 
-body[data-tema="netruim"] i.fa-internet-archive:not(.btn-plataforma > *) {
-  padding-right: 0.5rem;
-  width: max-content;
-  font-family: 'Times New Roman' !important;
-}
+  & i.fa-internet-archive:not(.btn-plataforma > *) {
+    padding-right: 0.5rem;
+    width: max-content;
+    font-family: 'Times New Roman' !important;
+  }
 
-body[data-tema="netruim"] i.fa-youtube:not(.btn-plataforma > *)::before {
-  content: "[yt]";
-}
+  & i.fa-youtube:not(.btn-plataforma > *)::before {
+    content: "[yt]";
+  }
 
-body[data-tema="netruim"] i.fa-youtube:not(.btn-plataforma > *) {
-  padding-right: 0.5rem;
-  width: max-content;
-  font-family: 'Times New Roman' !important;
-}
+  & i.fa-youtube:not(.btn-plataforma > *) {
+    padding-right: 0.5rem;
+    width: max-content;
+    font-family: 'Times New Roman' !important;
+  }
 
-body[data-tema="netruim"] .plataformas_list {
-  gap: 15px;
-}
+  .plataformas_list {
+    gap: 15px;
+  }
 
-body[data-tema="netruim"] .btn-plataforma > i {
-  display: none;
-}
+  .btn-plataforma > i {
+    display: none;
+  }
 
-body[data-tema="netruim"] .btn-plataforma > *::before {
-  content: "";
-}
+  .btn-plataforma > *::before {
+    content: "";
+  }
 
-body[data-tema="netruim"] .playlist-duracao > span {
-  padding-left: 0;
-  padding-right: 0;
-  width: max-content;
-}
+  .playlist-duracao > span {
+    padding-left: 0;
+    padding-right: 0;
+    width: max-content;
+  }
 
-body[data-tema="netruim"] i.fa-list {
-  width: max-content;
-  font-family: 'Times New Roman' !important;
-  font-weight: normal;
-  padding-right: 0;
-}
+  & i.fa-list {
+    width: max-content;
+    font-family: 'Times New Roman' !important;
+    font-weight: normal;
+    padding-right: 0;
+  }
 
-/*tem um caractere invisivel depois do \a*/
-body[data-tema="netruim"] i.fa-list::before {
-  content: "[list]\a𝅺";
-}
+  /* tem um caractere invisivel depois do \a */
+  & i.fa-list::before {
+    content: "[list]\a𝅺";
+  }
 
-body[data-tema="netruim"] i.fa-close {
-  width: max-content;
-  font-family: 'Times New Roman' !important;
-}
+  & i.fa-close {
+    width: max-content;
+    font-family: 'Times New Roman' !important;
+  }
 
-body[data-tema="netruim"] i.fa-close::before {
-  content: "[close]";
-}
+  & i.fa-close::before {
+    content: "[close]";
+  }
 
-body[data-tema="netruim"] i.fa-arrow-up {
-  width: max-content;
-  font-family: 'Times New Roman' !important;
-  font-weight: bold;
-  font-size: 2em;
-}
+  & i.fa-arrow-up {
+    width: max-content;
+    font-family: 'Times New Roman' !important;
+    font-weight: bold;
+    font-size: 2em;
+  }
 
-body[data-tema="netruim"] i.fa-arrow-up::before {
-  content: "↑";
-}
+  & i.fa-arrow-up::before {
+    content: "↑";
+  }
 
-body[data-tema="netruim"] i.fa-arrow-down {
-  width: max-content;
-  font-family: 'Times New Roman' !important;
-  font-weight: bold;
-  font-size: 2em;
-}
+  & i.fa-arrow-down {
+    width: max-content;
+    font-family: 'Times New Roman' !important;
+    font-weight: bold;
+    font-size: 2em;
+  }
 
-body[data-tema="netruim"] .spr_egg {
-  display: none;
-}
+  .spr_egg {
+    display: none;
+  }
 
-body[data-tema="netruim"] .scr_litemdesc_slash_scr_litemdesc_gml_36_0 {
-  display: block;
-}
+  .scr_litemdesc_slash_scr_litemdesc_gml_36_0 {
+    display: block;
+  }
 
-body[data-tema="netruim"] .item_painel {
-  background: inherit;
-}
+  .item_painel {
+    background: inherit;
+  }
 
-body[data-tema="netruim"] .item_painel * {
-  color: black;
-}
+  .item_painel * {
+    color: black;
+  }
 
-body[data-tema="netruim"] .item_info_desc {
-  background-color: revert !important;
-  color: revert !important;
-  border: revert;
-  border-radius: revert;
-  box-shadow: revert;
-  text-decoration: revert;
-  transition: none !important;
-}
+  .item_info_debug {
+    border: none;
+  }
 
-body[data-tema="netruim"] .item_info_label p {
-  border: revert;
+  .item_info_desc {
+    background-color: revert !important;
+    color: revert !important;
+    border: revert;
+    border-radius: revert;
+    box-shadow: revert;
+    text-decoration: revert;
+    transition: none !important;
+  }
+
+  .item_info_label p {
+    border: revert;
+  }
 }

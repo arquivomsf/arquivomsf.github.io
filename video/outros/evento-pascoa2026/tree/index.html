@@ -19,8 +19,8 @@
     <script src="../../../../js/shared.js"></script>
     <script src="tree.js"></script>
 </head>
-<body class="font-[AdwaitaSans-Regular] bg-gray-200" onload="carregarDados()">
-    <div class="darkness absolute left-0 top-0 w-screen h-screen bg-black cursor-pointer" onclick="unleash()"></div>
+<body class="font-[AdwaitaSans-Regular] bg-gray-200 overflow-hidden" onload="carregarDados()">
+    <div class="darkness absolute left-0 top-0 w-screen h-screen bg-black cursor-pointer z-9" onclick="unleash()"></div>
     <nav class="px-2 bg-gray-800 sticky top-0 w-[100%] text-white flex flex-row sm:flex-row items-center z-10 navbar-default">
         <div class="tab w-[100%] flex flex-row justify-between">
             <div class="flex flex-row">
@@ -59,14 +59,14 @@
 
     <div id="embed_page" class="tabcontent m-2">
         <div class="embed_content_list p-2 grid grid-cols-1 gap-2">
-            <div class="p-1 bg-white flex flex-col shadow-md rounded-md border border-gray-200">
-                <div class="p-1 flex flex-col flex-auto gap-2 items-center">
+            <div class="item_card p-1 bg-white flex flex-col shadow-md rounded-md border border-gray-200">
+                <div class="item_info_main p-1 flex flex-col flex-auto gap-2 items-center">
                     <img class="w-full md:w-[70%] lg:w-[30%] h-auto" style="image-rendering: pixelated;" src="obj_blocktree.gif">
                 </div>
             </div>
 
-            <div class="p-1 bg-white flex flex-col gap-2 shadow-md rounded-md border border-gray-200">
-                <div class="p-1 flex flex-col flex-auto gap-2 items-center">
+            <div class="item_card p-1 bg-white flex flex-col gap-2 shadow-md rounded-md border border-gray-200">
+                <div class="item_info_main p-1 flex flex-col flex-auto gap-2 items-center">
                     <div class="gambiarra page-404 hidden"></div>
                     <div class="tela step-0">
                         <span class="maisinfo_text data_string">* (Ele está atrás da árvore.)</span>

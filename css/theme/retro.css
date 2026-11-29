@@ -1,55 +1,67 @@
-/*retro theme*/
+:root {
+  --retro-gray1: #282828;
+  --retro-gray2: #51514F;
+  --retro-blue1: #268FC2;
+  --retro-blue2: #00D9AE;
+  --retro-blue3: #82E4E6;
+}
+
 body[data-tema="retro"] {
   font-family: 'InterUI-Regular' !important;
-  background-color: #282828 !important;
+  background-color: var(--retro-gray1) !important;
   color: white !important;
 }
 
 @keyframes borderColor {
   0% {
-    background-color: #268FC2;
+  background-color: var(--retro-blue1);
   }
   100% {
-    background-color: #82E4E6;
+  background-color: var(--retro-blue3);
   }
 }
 
-body[data-tema="retro"] nav, body[data-tema="retro"] .tabs-navbar, body[data-tema="retro"] #sidebar_main {
-  background-color: #282828 !important;
-}
+body[data-tema="retro"] {
+  & nav,
+  .tabs-navbar,
+  #sidebar_main {
+    background-color: var(--retro-gray1) !important;
+  }
 
-body[data-tema="retro"] .tab-link:not(.active):not(:focus):not(:hover) {
-  border-color: #282828 !important;
-  color: white !important;
-}
+  .tab-link:not(.active):not(:focus):not(:hover) {
+    border-color: var(--retro-gray1) !important;
+    color: white !important;
+  }
 
-body[data-tema="retro"] .tab-link:focus, body[data-tema="retro"] .tab-link:hover {
-  border-color: white !important;
-  color: white !important;
-}
+  .tab-link:focus,
+  .tab-link:hover {
+    border-color: white !important;
+    color: white !important;
+  }
 
-body[data-tema="retro"] .tab-link.active {
-  border-color: #00D9AE !important;
-  color: #00D9AE !important;
-}
+  .tab-link.active {
+    border-color: var(--retro-blue2) !important;
+    color: var(--retro-blue2) !important;
+  }
 
-body[data-tema="retro"] .tabcontent > div > div {
-  background-color: transparent !important;
-  border-color: #282828;
-  border-radius: 2px;
-  box-shadow: none !important;
-}
+  .item_card {
+    background-color: transparent !important;
+    border-color: var(--retro-gray1);
+    border-radius: 2px;
+    box-shadow: none !important;
+  }
 
-body[data-tema="retro"] .tabcontent > div > div > a {
-  padding: 4px 4px 4px 4px !important;
-}
+  .item_link {
+    padding: 4px 4px 4px 4px !important;
+  }
 
-body[data-tema="retro"] .tabcontent > div > div > a:hover, body[data-tema="retro"] .tabcontent > div > div > a:focus {
-  padding: 4px 4px 4px 4px !important;
-  background-color: #282828 !important;
-  position: relative;
-  transition: none !important;
-  &::after {
+  .item_link:hover,
+  .item_link:focus {
+    padding: 4px 4px 4px 4px !important;
+    background-color: var(--retro-gray1) !important;
+    position: relative;
+    transition: none !important;
+    &::after {
     position: absolute;
     content: "";
     top: calc(-1 * 3px);
@@ -57,22 +69,36 @@ body[data-tema="retro"] .tabcontent > div > div > a:hover, body[data-tema="retro
     z-index: -1;
     width: calc(100% + 3px * 2);
     height: calc(100% + 3px * 2);
-    background: #268FC2;
+    background: var(--retro-blue1);
     border-radius: 2px;
     animation: borderColor 0.5s alternate infinite;
+    }
   }
-}
 
-body[data-tema="retro"] .tabcontent > div > div.divide-y-1 a:hover, body[data-tema="retro"] .tabcontent > div > div.divide-y-1 a:focus {
-  border-color: transparent !important;
-}
+  .item_card.divide-y-1 a:hover,
+  .item_card.divide-y-1 a:focus {
+    border-color: transparent !important;
+  }
 
-body[data-tema="retro"] nav > div > button:hover, body[data-tema="retro"] nav > div > button:focus, body[data-tema="retro"] nav > div > div > div > a:hover, body[data-tema="retro"] nav > div > div > div > a:focus, body[data-tema="retro"] nav > div > div > div:not(:has(a)):not(:has(.navbar-divider)):hover, body[data-tema="retro"] nav > div > div > div:not(:has(a)):not(:has(.navbar-divider)):focus, body[data-tema="retro"] #sidebar_main > div > button:hover, body[data-tema="retro"] #sidebar_main > div > button:focus, body[data-tema="retro"] #sidebar_main > div > a:hover, body[data-tema="retro"] #sidebar_main > div > a:focus, body[data-tema="retro"] .btn-dark:hover, body[data-tema="retro"] .btn-dark:focus, body[data-tema="retro"] select:hover, body[data-tema="retro"] select:focus {
-  background-color: #282828 !important;
-  position: relative;
-  transition: none !important;
-  color: #00D9AE !important;
-  &::after {
+  & nav > div > button:hover,
+  & nav > div > button:focus,
+  & nav > div > div > div > a:hover,
+  & nav > div > div > div > a:focus,
+  & nav > div > div > div:not(:has(a)):not(:has(.navbar-divider)):hover,
+  & nav > div > div > div:not(:has(a)):not(:has(.navbar-divider)):focus,
+  #sidebar_main > div > button:hover,
+  #sidebar_main > div > button:focus,
+  #sidebar_main > div > a:hover,
+  #sidebar_main > div > a:focus,
+  .btn-dark:hover,
+  .btn-dark:focus,
+  & select:hover,
+  & select:focus {
+    background-color: var(--retro-gray1) !important;
+    position: relative;
+    transition: none !important;
+    color: var(--retro-blue2) !important;
+    &::after {
     position: absolute;
     content: "";
     top: calc(-1 * 3px);
@@ -80,26 +106,28 @@ body[data-tema="retro"] nav > div > button:hover, body[data-tema="retro"] nav > 
     z-index: -1;
     width: calc(100% + 3px * 2);
     height: calc(100% + 3px * 2);
-    background: #268FC2;
+    background: var(--retro-blue1);
     border-radius: 2px;
     animation: borderColor 0.5s alternate infinite;
+    }
   }
-}
 
-body[data-tema="retro"] .list-group-item {
-  border-color: white !important;
-}
+  .list-group-item {
+    border-color: white !important;
+  }
 
-body[data-tema="retro"] select:not(:hover), body[data-tema="retro"] select:not(:focus) {
-  border-left: transparent !important;
-  border-right: transparent !important;
-  border-top: 1px solid #51514F;
-  border-bottom: 1px solid #51514F;
-}
+  & select:not(:hover),
+  & select:not(:focus) {
+    border-left: transparent !important;
+    border-right: transparent !important;
+    border-top: 1px solid var(--retro-gray2);
+    border-bottom: 1px solid var(--retro-gray2);
+  }
 
-body[data-tema="retro"] .themes_list:hover, body[data-tema="retro"] .themes_list:focus {
-  position: relative;
-  &::after {
+  .themes_list:hover,
+  .themes_list:focus {
+    position: relative;
+    &::after {
     position: absolute;
     content: "";
     top: calc(-1 * 3px);
@@ -107,21 +135,22 @@ body[data-tema="retro"] .themes_list:hover, body[data-tema="retro"] .themes_list
     z-index: -1;
     width: calc(100% + 3px * 2);
     height: calc(100% + 3px * 2);
-    background: #268FC2;
+    background: var(--retro-blue1);
     border-radius: 2px;
     animation: borderColor 0.5s alternate infinite;
+    }
   }
-}
 
-body[data-tema="retro"] input:focus {
-  border-color: #00D9AE !important;
-  background-color: transparent !important;
-}
+  & input:focus {
+    border-color: var(--retro-blue2) !important;
+    background-color: transparent !important;
+  }
 
-body[data-tema="retro"] .btn-plataforma:hover, body[data-tema="retro"] .btn-plataforma:focus {
-  position: relative;
-  transition: none !important;
-  &::after {
+  .btn-plataforma:hover,
+  .btn-plataforma:focus {
+    position: relative;
+    transition: none !important;
+    &::after {
     position: absolute;
     content: "";
     top: calc(-1 * 3px);
@@ -129,26 +158,27 @@ body[data-tema="retro"] .btn-plataforma:hover, body[data-tema="retro"] .btn-plat
     z-index: -1;
     width: calc(100% + 3px * 2);
     height: calc(100% + 3px * 2);
-    background: #268FC2;
+    background: var(--retro-blue1);
     border-radius: 2px;
     animation: borderColor 0.5s alternate infinite;
+    }
   }
-}
 
-body[data-tema="retro"] .item_chip {
-  color: white;
-}
+  .item_chip {
+    color: white;
+  }
 
-body[data-tema="retro"] .item_info_desc {
-  padding: 4px 4px 4px 4px !important;
-}
+  .item_info_desc {
+    padding: 4px 4px 4px 4px !important;
+  }
 
-body[data-tema="retro"] .item_info_desc:hover, body[data-tema="retro"] .item_info_desc:focus {
-  padding: 4px 4px 4px 4px !important;
-  background-color: #282828 !important;
-  position: relative;
-  transition: none !important;
-  &::after {
+  .item_info_desc:hover,
+  .item_info_desc:focus {
+    padding: 4px 4px 4px 4px !important;
+    background-color: var(--retro-gray1) !important;
+    position: relative;
+    transition: none !important;
+    &::after {
     position: absolute;
     content: "";
     top: calc(-1 * 3px);
@@ -156,8 +186,9 @@ body[data-tema="retro"] .item_info_desc:hover, body[data-tema="retro"] .item_inf
     z-index: -1;
     width: calc(100% + 3px * 2);
     height: calc(100% + 3px * 2);
-    background: #268FC2;
+    background: var(--retro-blue1);
     border-radius: 2px;
     animation: borderColor 0.5s alternate infinite;
+    }
   }
 }

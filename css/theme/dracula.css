@@ -41,137 +41,146 @@ SOFTWARE.
 
 body[data-tema="dracula"] {
   background-color: var(--dracula-bg) !important;
-}
 
-body[data-tema="dracula"] .tabcontent:not(.page-404) > div > div {
-  background-color: inherit !important;
-  border-color: var(--dracula-fg) !important;
-}
+  .tabcontent:not(.page-404) > div > div {
+    background-color: inherit !important;
+    border-color: var(--dracula-fg) !important;
+  }
 
-body[data-tema="dracula"] .page-404 > div > div {
-  background-color: inherit !important;
-  border: none !important;
-}
+  .page-404 > div > div {
+    background-color: inherit !important;
+    border: none !important;
+  }
 
-body[data-tema="dracula"] .tabcontent > div > div > a:hover, body[data-tema="dracula"] .tabcontent > div > div > a:focus {
-  background-color: var(--dracula-sel) !important;
-}
+  .item_link:hover,
+  .item_link:focus {
+    background-color: var(--dracula-sel) !important;
+  }
 
-body[data-tema="dracula"] b:not(.text-5xl) {
-  color: var(--dracula-red) !important;
-}
+  & b:not(.text-5xl) {
+    color: var(--dracula-red) !important;
+  }
 
-body[data-tema="dracula"] b.text-5xl {
-  color: var(--dracula-fg) !important;
-}
+  & b.text-5xl {
+    color: var(--dracula-fg) !important;
+  }
 
-body[data-tema="dracula"] .tabcontent > div > div > a > p, body[data-tema="dracula"] .tabcontent:not(.page-404) > div > div > div > p {
-  color: var(--dracula-orange);
-}
+  .item_link > p,
+  .tabcontent:not(.page-404) > div > div > div > p {
+    color: var(--dracula-orange);
+  }
 
-body[data-tema="dracula"] .tabcontent.page-404 > div > div > div > p {
-  color: var(--dracula-fg) !important;
-}
+  .tabcontent.page-404 > div > div > div > p {
+    color: var(--dracula-fg) !important;
+  }
 
-body[data-tema="dracula"] nav, body[data-tema="dracula"] .tabs-navbar {
-  background-color: var(--dracula-sel) !important;
-}
+  & nav,
+  .tabs-navbar {
+    background-color: var(--dracula-sel) !important;
+  }
 
-body[data-tema="dracula"] .tab-link.active, body[data-tema="dracula"] .tab-link:focus, body[data-tema="dracula"] .tab-link:hover {
-  border-color: var(--dracula-red) !important;
-  color: var(--dracula-red) !important;
-}
+  .tab-link.active,
+  .tab-link:focus,
+  .tab-link:hover {
+    border-color: var(--dracula-red) !important;
+    color: var(--dracula-red) !important;
+  }
 
-body[data-tema="dracula"] .tab-link:not(.active):not(:focus):not(:hover) {
-  border-color: var(--dracula-sel) !important;
-  color: var(--dracula-fg) !important;
-}
+  .tab-link:not(.active):not(:focus):not(:hover) {
+    border-color: var(--dracula-sel) !important;
+    color: var(--dracula-fg) !important;
+  }
 
-body[data-tema="dracula"] select:focus {
-  background-color: var(--dracula-bg) !important;
-}
+  & select:focus {
+    background-color: var(--dracula-bg) !important;
+  }
 
-body[data-tema="dracula"] #sidebar_main {
-  background-color: var(--dracula-bg) !important;
-}
+  #sidebar_main {
+    background-color: var(--dracula-bg) !important;
+  }
 
-body[data-tema="dracula"] #sidebar_main > div > button {
-  color: var(--dracula-fg) !important;
-}
+  #sidebar_main > div > button {
+    color: var(--dracula-fg) !important;
+  }
 
-body[data-tema="dracula"] #sidebar_main > div > button:hover {
-  background-color: var(--dracula-sel) !important;
-}
+  #sidebar_main > div > button:hover {
+    background-color: var(--dracula-sel) !important;
+  }
 
-body[data-tema="dracula"] #sidebar_main > .font-bold {
-  color: var(--dracula-red) !important;
-}
+  #sidebar_main > .font-bold {
+    color: var(--dracula-red) !important;
+  }
 
-body[data-tema="dracula"] #sidebar_main > .console_list > a, body[data-tema="dracula"] #sidebar_main > .maislinks_list > a {
-  color: var(--dracula-orange) !important;
-}
+  #sidebar_main > .console_list > a,
+  #sidebar_main > .maislinks_list > a {
+    color: var(--dracula-orange) !important;
+  }
 
-body[data-tema="dracula"] #sidebar_main > .console_list > a:hover, body[data-tema="dracula"] #sidebar_main > .maislinks_list > a:hover {
-  background-color: var(--dracula-sel) !important;
-}
+  #sidebar_main > .console_list > a:hover,
+  #sidebar_main > .maislinks_list > a:hover {
+    background-color: var(--dracula-sel) !important;
+  }
 
-body[data-tema="dracula"] select {
-  color: var(--dracula-orange) !important;
-  border-color: var(--dracula-fg) !important;
-}
+  & select {
+    color: var(--dracula-orange) !important;
+    border-color: var(--dracula-fg) !important;
+  }
 
-body[data-tema="dracula"] select:hover {
-  background-color: var(--dracula-sel) !important;
-}
+  & select:hover {
+    background-color: var(--dracula-sel) !important;
+  }
 
-body[data-tema="dracula"] .list-group, body[data-tema="dracula"] .list-group-item {
-  border: none !important;
-  color: var(--dracula-orange) !important;
-  font-style: italic;
-}
+  .list-group,
+  .list-group-item {
+    border: none !important;
+    color: var(--dracula-orange) !important;
+    font-style: italic;
+  }
 
-body[data-tema="dracula"] .list-group-item::before {
-  content: "•";
-  margin-right: 5px;
-}
+  .list-group-item::before {
+    content: "•";
+    margin-right: 5px;
+  }
 
-body[data-tema="dracula"] .italic {
-  font-style: normal;
-  color: var(--dracula-purple) !important;
-}
+  .italic {
+    font-style: normal;
+    color: var(--dracula-purple) !important;
+  }
 
-body[data-tema="dracula"] .btn-dark:not(:hover), body[data-tema="dracula"] .btn-dark:not(:focus) {
-  background-color: var(--dracula-sel) !important;
-}
+  .btn-dark:not(:hover),
+  .btn-dark:not(:focus) {
+    background-color: var(--dracula-sel) !important;
+  }
 
-body[data-tema="dracula"] span.maisinfo_text {
-  color: var(--dracula-orange) !important;
-}
+  & span.maisinfo_text {
+    color: var(--dracula-orange) !important;
+  }
 
-body[data-tema="dracula"] .item_painel * {
-  color: var(--dracula-fg);
-}
+  .item_painel * {
+    color: var(--dracula-fg);
+  }
 
-body[data-tema="dracula"] .chip_info {
-  color: var(--dracula-fg);
-}
+  .chip_info {
+    color: var(--dracula-fg);
+  }
 
-body[data-tema="dracula"] .chip_erro {
-  color: var(--dracula-red);
-}
+  .chip_erro {
+    color: var(--dracula-red);
+  }
 
-body[data-tema="dracula"] .chip_aviso {
-  color: var(--dracula-yellow);
-}
+  .chip_aviso {
+    color: var(--dracula-yellow);
+  }
 
-body[data-tema="dracula"] .item_info_desc {
-  color: var(--dracula-purple) !important;
-}
+  .item_info_desc {
+    color: var(--dracula-purple) !important;
+  }
 
-body[data-tema="dracula"] .item_info_desc:hover {
-  background-color: var(--dracula-sel) !important;
-}
+  .item_info_desc:hover {
+    background-color: var(--dracula-sel) !important;
+  }
 
-body[data-tema="dracula"] .item_info_desc span {
-  color: var(--dracula-fg) !important;
+  .item_info_desc span {
+    color: var(--dracula-fg) !important;
+  }
 }

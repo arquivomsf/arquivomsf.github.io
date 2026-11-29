@@ -1,28 +1,30 @@
-body[data-tema="arredondado"] img {
-  border-radius: 8px;
-}
+body[data-tema="arredondado"] {
+  & img {
+    border-radius: 8px;
+  }
 
-body[data-tema="arredondado"] .video-duracao {
-  border-radius: 5px;
-}
-
-body[data-tema="arredondado"] .playlist-duracao {
-  border-top-right-radius: 8px;
-  border-bottom-right-radius: 8px;
-}
-
-body[data-tema="arredondado"] iframe {
-  border-radius: 12px;
-}
-
-body[data-tema="arredondado"] select {
+  .video-duracao {
     border-radius: 5px;
-}
+  }
 
-body[data-tema="arredondado"] .nav-link {
+  .playlist-duracao {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+  }
+
+  & iframe {
+    border-radius: 12px;
+  }
+
+  & select {
     border-radius: 5px;
-}
+  }
 
-body[data-tema="arredondado"] .btn-plataforma {
+  .nav-link {
+    border-radius: 5px;
+  }
+
+  .btn-plataforma {
     border-radius: 20px;
+  }
 }

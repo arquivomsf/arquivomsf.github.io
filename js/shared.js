@@ -788,7 +788,7 @@ function create_item(url="",type="",class_name="",i=0,console="",nome="",jogo=""
 
         document.querySelector("."+class_name).insertAdjacentHTML("beforeend", `
             <div class="${extras_class} item_card bg-white flex flex-col *:not-first:border-t *:border-gray-300 shadow-md rounded-md border border-gray-200">
-                <a ${url} class="item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
+                <a ${url} class="item_link item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
                     <div class="relative h-auto">
                         <img src="${thumbnail}" class="w-auto h-auto aspect-video object-contain" loading="lazy" decoding="async">
                         <div class="video-duracao z-2 absolute bottom-[8px] right-[8px] bg-black/70">
@@ -812,7 +812,7 @@ function create_item(url="",type="",class_name="",i=0,console="",nome="",jogo=""
 
         document.querySelector("."+class_name).insertAdjacentHTML("beforeend", `
             <div class="${extras_class} item_card bg-white flex flex-col *:not-first:border-t *:border-gray-300 shadow-md rounded-md border border-gray-200">
-                <a ${url} class="item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
+                <a ${url} class="item_link item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
                     <div class="relative h-auto">
                         <img src="${thumbnail}" class="w-auto h-auto aspect-video object-contain" loading="lazy" decoding="async">
                         <div class="playlist-duracao z-2 absolute h-full w-[30%] bottom-0 right-0 bg-black/70">
@@ -830,13 +830,13 @@ function create_item(url="",type="",class_name="",i=0,console="",nome="",jogo=""
         else url = `href="${url}" target="_blank"`;
         document.querySelector("."+class_name).insertAdjacentHTML("beforeend", `
             <div class="item_card bg-white flex flex-col *:not-first:border-t *:border-gray-300 shadow-md rounded-md border border-gray-200">
-                <a ${url} class="item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
+                <a ${url} class="item_link item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
                     <div class="w-auto h-[225px]">
                         <img src="capas/${console}/${jogo}.webp" class="h-[225px] object-contain" loading="lazy" decoding="async">
                     </div>
                     <b class="item_titulo text-center">${nome}</b>
                 </a>
-                <a href="console?id=${console}" class="item_info_label p-2 flex flex-row grow-0 *:not-first:border-l *:border-gray-300 flex-1 gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
+                <a href="console?id=${console}" class="item_link item_info_label p-2 flex flex-row grow-0 *:not-first:border-l *:border-gray-300 flex-1 gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
                     <p class="py-1 px-2 h-min w-fit m-auto flex-auto text-center">${get_console_name(console)}</p>
                     <p class="py-1 px-2 h-min w-fit m-auto flex-1 text-center"><span class="${TEXTO_SOLTO}" ${texto_solto(console.toUpperCase())}></span></p>
                 </a>
@@ -850,7 +850,7 @@ function create_item(url="",type="",class_name="",i=0,console="",nome="",jogo=""
         else url = `href="${url}" target="_blank"`;
         document.querySelector("."+class_name).insertAdjacentHTML("beforeend", `
             <div class="item_card bg-white flex flex-col *:not-first:border-t *:border-gray-300 shadow-md rounded-md border border-gray-200">
-                <a ${url} class="item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
+                <a ${url} class="item_link item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
                     <div class="w-auto h-[225px]">
                         <img src="capas/${console}/${jogo}.webp" class="h-[225px] object-contain" loading="lazy" decoding="async">
                     </div>
@@ -865,7 +865,7 @@ function create_item(url="",type="",class_name="",i=0,console="",nome="",jogo=""
         else url = `href="${url}" target="_blank"`;
         document.querySelector("."+class_name).insertAdjacentHTML("beforeend", `
             <div class="item_card bg-white flex flex-col *:not-first:border-t *:border-gray-300 shadow-md rounded-md border border-gray-200">
-                <a ${url} class="item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
+                <a ${url} class="item_link item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
                     <div class="relative h-auto">
                         <img src="video/${console}/${thumbnail}" class="w-auto h-auto aspect-video object-contain" loading="lazy" decoding="async">
                         <div class="video-duracao z-2 absolute bottom-[8px] right-[8px] bg-black/70">
@@ -884,7 +884,7 @@ function create_item(url="",type="",class_name="",i=0,console="",nome="",jogo=""
         else url = `href="${url}" target="_blank"`;
         document.querySelector("."+class_name).insertAdjacentHTML("beforeend", `
             <div class="item_card bg-white flex flex-col *:not-first:border-t *:border-gray-300 shadow-md rounded-md border border-gray-200">
-                <a ${url} class="item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
+                <a ${url} class="item_link item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
                     <div class="relative h-auto">
                         <img src="video/${console}/${jogo}/${thumbnail}" class="w-auto h-auto aspect-video object-contain" loading="lazy" decoding="async">
                         <div class="video-duracao z-2 absolute bottom-[8px] right-[8px] bg-black/70">
@@ -902,7 +902,7 @@ function create_item(url="",type="",class_name="",i=0,console="",nome="",jogo=""
         url = "";
         document.querySelector("."+class_name).insertAdjacentHTML("beforeend", `
             <div class="item_card bg-white flex flex-col *:not-first:border-t *:border-gray-300 shadow-md rounded-md border border-gray-200">
-                <a ${url} class="item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
+                <a ${url} class="item_link item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
                     <div class="relative h-auto">
                         <img src="video/etc/lost/${thumbnail}" class="thumbnail w-auto h-auto aspect-video object-contain" loading="lazy" decoding="async">
                         <div class="video-duracao z-2 absolute bottom-[8px] right-[8px] bg-black/70">
@@ -911,7 +911,7 @@ function create_item(url="",type="",class_name="",i=0,console="",nome="",jogo=""
                     </div>
                     <b class="item_titulo text-center">${nome}</b>
                 </a>
-                <a ${url} class="item_info_label p-2 flex flex-row grow-0 *:not-first:border-l *:border-gray-300 flex-1 gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
+                <a ${url} class="item_link item_info_label p-2 flex flex-row grow-0 *:not-first:border-l *:border-gray-300 flex-1 gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
                     <p class="py-1 px-2 h-min w-fit m-auto flex-auto text-center">${data}</p>
                     <p class="py-1 px-2 h-min w-fit m-auto flex-1 text-center hidden"><span class="${TEXTO_SOLTO}" ${texto_solto(console.toUpperCase())}></span></p>
                 </a>
@@ -929,11 +929,11 @@ function create_item(url="",type="",class_name="",i=0,console="",nome="",jogo=""
         url = `href="${url}" target="_blank"`;
         document.querySelector("."+class_name).insertAdjacentHTML("beforeend", `
             <div class="item_card bg-white flex flex-col *:not-first:border-t *:border-gray-300 shadow-md rounded-md border border-gray-200">
-                <a ${url} class="item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
+                <a ${url} class="item_link item_info_main p-2 flex flex-col grow gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
                     <img src="video/etc/thumbsvelhas/${thumbnail}" class="thumbnail w-full h-auto aspect-video object-cover" loading="lazy" decoding="async">
                     <b class="item_titulo text-center">${nome}</b>
                 </a>
-                <a ${url} class="item_info_label p-2 flex flex-row grow-0 *:not-first:border-l *:border-gray-300 flex-1 gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
+                <a ${url} class="item_link item_info_label p-2 flex flex-row grow-0 *:not-first:border-l *:border-gray-300 flex-1 gap-2 items-center transition-all duration-150 hover:bg-black/20 focus:bg-black/20">
                     <p class="py-1 px-2 h-min w-fit m-auto flex-auto text-center">${data}</p>
                     <p class="py-1 px-2 h-min w-fit m-auto flex-1 text-center hidden"><span class="${TEXTO_SOLTO}" ${texto_solto(console.toUpperCase())}></span></p>
                 </a>
